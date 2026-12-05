@@ -359,7 +359,7 @@ MCP 通过 stdio 通信，不监听 HTTP 端口。提供 12 项工具，准确�
 
 ## 许可与第三方声明
 
-GeoSet 由 **上海赢钞帅科技有限公司（YCS Tech）**维护。
+GeoSet 由 **[上海赢钞帅科技有限公司](https://ycstech.cn)（YCS Tech）**维护。
 
 GeoSet 自有代码与文档采用 [MIT License](https://github.com/ycstech-cn/geoset/blob/main/LICENSE)，允许在保留必要版权与许可声明的条件下使用、修改和再分发，包括商业使用。
 
