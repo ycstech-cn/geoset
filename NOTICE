@@ -1,0 +1,8 @@
+GeoSet 1.1.0
+Copyright 2026 上海赢钞帅科技有限公司 (YCS Tech)
+
+GeoSet's local entry points and Chinese guidance are provided under the MIT License.
+The runtime depends on geo-optimizer-skill 4.31.2, by Juan Camilo Auriti / Auriti Labs, under the MIT License.
+Upstream: https://github.com/Auriti-Labs/geo-optimizer-skill
+The upstream package is installed independently, not renamed or represented as YCS's original algorithm.
+All third-party dependencies retain their own licenses and copyright notices.

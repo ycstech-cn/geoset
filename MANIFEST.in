@@ -1,0 +1,4 @@
+include LICENSE NOTICE README.md install.py RELEASING.md CHANGELOG.md .gitignore
+recursive-include .github *.yml
+recursive-include skill *.md *.yaml *.py
+recursive-include tests *.py

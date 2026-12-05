@@ -1,0 +1,4 @@
+interface:
+  display_name: "GeoSet 本机工具"
+  short_description: "在本机完成网站 GEO 检查、交付结果文件并用中文解释证据，不连接 YCS 服务器"
+  default_prompt: "使用 $geoset-tools 在本机检查我的网站，说明主要发现、对应证据和处理建议，并提供结果文件。"
