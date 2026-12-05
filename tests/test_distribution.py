@@ -43,7 +43,7 @@ def test_mcp_config_has_geoset_command_and_is_pure_json():
     assert result.exit_code==0
     server=json.loads(result.output)['mcpServers']['geoset']
     assert server['command']=='uvx'
-    assert server['args']==['--from','geoset==1.1.0','geoset-mcp']
+    assert server['args']==['--from','geoset==1.1.1','geoset-mcp']
     assert 'ycstech' not in result.output
 
 def test_mcp_python_config_is_local():

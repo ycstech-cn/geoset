@@ -11,7 +11,7 @@ description: 使用 GeoSet 在本机检查网站的 GEO 技术条件、JSON-LD�
 
 解释器为本 SKILL.md 所在目录的 `.venv/Scripts/python.exe`（Windows）或 `.venv/bin/python`（macOS/Linux）。下文 `<python>` 指这个绝对路径；不要猜测系统 Python 或其他已安装的 `geo`。
 
-先运行 `<python> -m geoset_local.cli --version`，应返回 `GeoSet, version 1.1.0`。缺失环境时用已安装的 `geoset install-skill --target <技能绝对目录>`，或在公开发布后使用 `uvx --from geoset==1.1.0 geoset install-skill --target <技能绝对目录>` 准备环境，不改用远程服务。运行环境在技能目录内，不能用会随 uvx 缓存清理而失效的临时解释器替代。
+先运行 `<python> -m geoset_local.cli --version`，应返回 `GeoSet, version 1.1.1`。缺失环境时用已安装的 `geoset install-skill --target <技能绝对目录>`，或在公开发布后使用 `uvx --from geoset==1.1.1 geoset install-skill --target <技能绝对目录>` 准备环境，不改用远程服务。运行环境在技能目录内，不能用会随 uvx 缓存清理而失效的临时解释器替代。
 
 常用任务：
 

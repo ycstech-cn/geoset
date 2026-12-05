@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.1.1
+
+- Synchronize the PyPI description with the GitHub README and product summary.
+- Document cross-platform quick installation, features, CLI, Skill and MCP usage.
+- Use absolute documentation links so they work on both GitHub and PyPI.
+- No changes to checking algorithms, dependencies or network policy.
+
 ## 1.1.0
 
 - Prepare the geoset Python distribution and geoset / geoset-mcp entry points.

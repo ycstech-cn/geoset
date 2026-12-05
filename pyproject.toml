@@ -4,8 +4,8 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "geoset"
-version = "1.1.0"
-description = "GeoSet：基于 GEO Optimizer 的中文本机 CLI、Skill 与 MCP"
+version = "1.1.1"
+description = "GeoSet 是一套生成式引擎优化（GEO，Generative Engine Optimization）工具集，帮助检查网站在 AI 搜索与生成式回答场景中的访问条件、内容结构、信息可引用性和结构化数据，提供审计报告、问题分析与优化建议，支持 CLI、MCP 和 Skills 三种使用方式。"
 readme = "README.md"
 requires-python = ">=3.11"
 license = "MIT"

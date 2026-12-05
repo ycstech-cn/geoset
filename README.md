@@ -42,7 +42,7 @@ $geoset-tools 检查 https://example.com/，解释主要问题并保存检查报
 ### MCP：一条命令启动
 
 ```sh
-uvx --from geoset==1.1.0 geoset-mcp
+uvx --from geoset==1.1.1 geoset-mcp
 ```
 
 该命令自动准备所需包并启动 stdio 工具进程；要让 AI 调用工具，还需在客户端添加下文的 [MCP 配置](#mcp-配置)。终端中等待输入属于正常状态。
@@ -296,7 +296,7 @@ uvx --from geoset geoset install-skill --target "$HOME/my-skills/geoset-tools"
   "mcpServers": {
     "geoset": {
       "command": "uvx",
-      "args": ["--from", "geoset==1.1.0", "geoset-mcp"]
+      "args": ["--from", "geoset==1.1.1", "geoset-mcp"]
     }
   }
 }
@@ -353,7 +353,7 @@ MCP 通过 stdio 通信，不监听 HTTP 端口。提供 12 项工具，准确�
 - [GitHub Releases](https://github.com/ycstech-cn/geoset/releases)：下载 wheel 和源码包。
 - [Issues](https://github.com/ycstech-cn/geoset/issues)：提交问题与建议。
 
-本地 wheel 安装示例：`python -m pip install ./geoset-1.1.0-py3-none-any.whl`。源码安装步骤与发布流程见 [RELEASING.md](RELEASING.md)。
+本地 wheel 安装示例：`python -m pip install ./geoset-1.1.1-py3-none-any.whl`。源码安装步骤与发布流程见 [RELEASING.md](https://github.com/ycstech-cn/geoset/blob/main/RELEASING.md)。
 
 反馈时请附 GeoSet 版本、操作系统、执行命令及脱敏错误信息，不提交密码、令牌或未经脱敏的客户材料。
 
@@ -361,8 +361,8 @@ MCP 通过 stdio 通信，不监听 HTTP 端口。提供 12 项工具，准确�
 
 GeoSet 由 **上海赢钞帅科技有限公司（YCS Tech）**维护。
 
-GeoSet 自有代码与文档采用 [MIT License](LICENSE)，允许在保留必要版权与许可声明的条件下使用、修改和再分发，包括商业使用。
+GeoSet 自有代码与文档采用 [MIT License](https://github.com/ycstech-cn/geoset/blob/main/LICENSE)，允许在保留必要版权与许可声明的条件下使用、修改和再分发，包括商业使用。
 
-检查引擎使用 [Auriti Labs / GEO Optimizer](https://github.com/Auriti-Labs/geo-optimizer-skill) 4.31.2，保留 Juan Camilo Auriti 的版权与 MIT 许可声明。其他第三方依赖保留各自许可，完整来源说明见 [NOTICE](NOTICE)。
+检查引擎使用 [Auriti Labs / GEO Optimizer](https://github.com/Auriti-Labs/geo-optimizer-skill) 4.31.2，保留 Juan Camilo Auriti 的版权与 MIT 许可声明。其他第三方依赖保留各自许可，完整来源说明见 [NOTICE](https://github.com/ycstech-cn/geoset/blob/main/NOTICE)。
 
 软件按现状提供，不保证特定排名、流量或 AI 引用结果。
