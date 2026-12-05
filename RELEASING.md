@@ -5,7 +5,7 @@
 ## 命名
 
 - 产品显示名：GeoSet。
-- PyPI分发名：拟用 geoset，提交时以平台接受为准；404检查不预留名称。
+- PyPI分发名：geoset，1.1.0 已于 2026-12-05 发布。
 - CLI：geoset。
 - MCP进程：geoset-mcp；工具名保留 geoset_audit 等前缀。
 - Skill：$geoset-tools；自动安装入口 geoset install-skill。

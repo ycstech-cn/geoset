@@ -4,7 +4,7 @@
 
 **所有检查（包括总审计）在使用者电脑执行，不连接 YCS 服务器，不需要 YCS 账号。**网页检查仍需联网读取目标网站，不提供模型 API 或付费引用查询。
 
-> 发行版本以 [PyPI 项目页面](https://pypi.org/project/geoset/) 为准。下方命令用于安装已发布版本；如当前尚无发行，可使用源码或本地 wheel 安装方式。
+> 1.1.0 已发布至 [PyPI](https://pypi.org/project/geoset/1.1.0/)，源码和安装包也可从 [GitHub Release](https://github.com/ycstech-cn/geoset/releases/tag/v1.1.0) 获取。
 
 ## CLI
 
