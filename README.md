@@ -1,10 +1,10 @@
 # GeoSet
 
-**生成式引擎优化工具集 · Generative Engine Optimization Toolkit**
+**生成式引擎优化（GEO）工具集 · Generative Engine Optimization Toolkit**
 
-GeoSet 帮助网站运营者、内容团队、开发者和 GEO 从业者，检查网站是否具备便于 AI 搜索系统发现、访问、理解和引用的信息条件，并将检查结果整理为报告和改进建议。
+GEO = Generative Engine Optimization（生成式引擎优化）：研究网站内容如何被 AI 搜索与生成式回答发现、理解并引用。GeoSet 把这件事做成可执行的检查与报告。
 
-生成式引擎优化（GEO，Generative Engine Optimization）关注网站及其内容在 AI 搜索和生成式回答中的呈现与引用。GeoSet 围绕这些环节，提供网站审计、内容分析、结构化数据检查、网站比较与历史追踪等功能，支持 **CLI、MCP、Skills** 三种使用方式。
+GeoSet 帮助网站运营者、内容团队、开发者和 GEO 从业者，检查网站是否具备便于 AI 搜索系统发现、访问、理解和引用的信息条件，并将检查结果整理为报告和改进建议。工具围绕网站审计、内容分析、结构化数据检查、网站比较与历史追踪展开，支持 **CLI、MCP、Skills** 三种使用方式。
 
 [快速安装](#快速安装) · [Windows](#windows) · [Linux](#linux) · [macOS](#macos) · [功能介绍](#功能介绍) · [MCP 配置](#mcp-配置) · [许可与第三方声明](#许可与第三方声明)
 
