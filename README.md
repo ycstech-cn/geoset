@@ -1,5 +1,7 @@
 # GeoSet
 
+[![M8ven Score](https://m8ven.ai/badge/mcp/ycstech-cn-geoset-gmyz9w)](https://m8ven.ai/mcp/ycstech-cn-geoset-gmyz9w?s=readme)
+
 **生成式引擎优化（GEO）工具集 · Generative Engine Optimization Toolkit**
 
 GEO = Generative Engine Optimization（生成式引擎优化）：研究网站内容如何被 AI 搜索与生成式回答发现、理解并引用。GeoSet 把这件事做成可执行的检查与报告。
